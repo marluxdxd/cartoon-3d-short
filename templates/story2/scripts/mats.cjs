@@ -1,0 +1,2 @@
+const fs=require('fs'),path=require('path');
+for (const d of process.argv.slice(2)) for (const f of fs.readdirSync(d)) { if(!f.endsWith('.glb'))continue; const b=fs.readFileSync(path.join(d,f)); const len=b.readUInt32LE(12); const j=JSON.parse(b.slice(20,20+len).toString()); console.log(d+'/'+f, (j.materials||[]).map(m=>m.name+':'+JSON.stringify((m.pbrMetallicRoughness||{}).baseColorFactor||'tex').slice(0,40)).join(' | ')); }

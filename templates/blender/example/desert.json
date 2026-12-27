@@ -1,0 +1,215 @@
+{
+ "res": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "frames": [
+  1,
+  60
+ ],
+ "engine": "eevee",
+ "samples": 24,
+ "look": "AgX - Punchy",
+ "exposure": 0.2,
+ "world": {
+  "hdri": "polyhaven:kloofendal_48d_partly_cloudy_puresky",
+  "res": "2k",
+  "strength": 1.1,
+  "rot": 120,
+  "saturation": 1.35
+ },
+ "sun": {
+  "az": 35,
+  "el": 28,
+  "power": 4.5,
+  "color": [
+   1.0,
+   0.9,
+   0.78
+  ],
+  "angle": 3
+ },
+ "ground": {
+  "size": [
+   400,
+   400
+  ],
+  "texture": "polyhaven:gravelly_sand",
+  "tile": 3,
+  "res": "1k",
+  "tint": [
+   1.0,
+   0.78,
+   0.55
+  ],
+  "relief": 6,
+  "relief_scale": 30,
+  "flat_radius": 18
+ },
+ "models": [
+  {
+   "src": "polyhaven:namaqualand_cliff_02",
+   "loc": [
+    -30,
+    70,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    30
+   ],
+   "scale": 6
+  },
+  {
+   "src": "polyhaven:namaqualand_cliff_02",
+   "loc": [
+    40,
+    95,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    200
+   ],
+   "scale": 7
+  },
+  {
+   "src": "polyhaven:Barrel_01",
+   "loc": [
+    1.3,
+    0.6,
+    0
+   ],
+   "material": "brass"
+  }
+ ],
+ "scatter": [
+  {
+   "src": "polyhaven:boulder_01",
+   "count": 45,
+   "area": [
+    [
+     -50,
+     6
+    ],
+    [
+     50,
+     80
+    ]
+   ],
+   "scale": [
+    0.4,
+    1.4
+   ],
+   "seed": 3,
+   "keep_out": [
+    [
+     0,
+     0,
+     7
+    ]
+   ]
+  },
+  {
+   "src": "polyhaven:dry_branches_medium_01",
+   "count": 25,
+   "area": [
+    [
+     -25,
+     -5
+    ],
+    [
+     25,
+     30
+    ]
+   ],
+   "scale": [
+    0.8,
+    1.3
+   ],
+   "seed": 7,
+   "keep_out": [
+    [
+     0,
+     0,
+     3
+    ]
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "name": "hero",
+   "img": "cards/hero.png",
+   "height": 1.7,
+   "loc": [
+    0,
+    0,
+    0
+   ],
+   "flat": 0.8,
+   "keys": [
+    {
+     "f": 1,
+     "tilt": 0
+    },
+    {
+     "f": 30,
+     "tilt": -12
+    },
+    {
+     "f": 45,
+     "tilt": 6
+    },
+    {
+     "f": 60,
+     "tilt": 0
+    }
+   ]
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "f": 1,
+    "pos": [
+     3.2,
+     -5.5,
+     0.35
+    ],
+    "look": [
+     0,
+     0,
+     1.3
+    ],
+    "fov": 52,
+    "roll": -4
+   },
+   {
+    "f": 60,
+    "pos": [
+     1.6,
+     -3.0,
+     0.55
+    ],
+    "look": [
+     0,
+     0,
+     1.25
+    ],
+    "fov": 44,
+    "roll": 2
+   }
+  ],
+  "dof": {
+   "focus_card": "hero",
+   "fstop": 1.2
+  },
+  "motion_blur": 0.5
+ },
+ "out": "out/desert",
+ "raytracing": false
+}
